@@ -1,0 +1,42 @@
+- generic [active] [ref=f8e1]:
+  - generic [ref=f8e3]:
+    - generic [ref=f8e6]:
+      - banner [ref=f8e7]:
+        - generic [ref=f8e8]:
+          - button "Войти" [ref=f8e9] [cursor=pointer]
+          - button "Регистрация" [ref=f8e11] [cursor=pointer]
+        - superscript [ref=f8e20] [cursor=pointer]: "4"
+        - generic [ref=f8e21]:
+          - checkbox
+        - img "Профиль" [ref=f8e29] [cursor=pointer]
+      - generic [ref=f8e32]:
+        - complementary [ref=f8e33]:
+          - generic [ref=f8e34] [cursor=pointer]:
+            - img "toggle" [ref=f8e35]
+            - generic [ref=f8e36]: Изумрудный город
+          - generic [ref=f8e37] [cursor=pointer]: Новости
+          - generic [ref=f8e42] [cursor=pointer]: Расписание
+          - generic [ref=f8e47] [cursor=pointer]: Мероприятия
+          - generic [ref=f8e52] [cursor=pointer]: Наставники
+          - generic [ref=f8e57] [cursor=pointer]: Ученики
+          - generic [ref=f8e64] [cursor=pointer]: Программы
+          - generic [ref=f8e70] [cursor=pointer]: Мы в VK
+          - generic [ref=f8e75] [cursor=pointer]: Telegram Бот
+          - generic [ref=f8e80] [cursor=pointer]: Группы
+          - generic [ref=f8e87] [cursor=pointer]: Мои дети
+        - generic [ref=f8e94]:
+          - generic [ref=f8e95]: "Текущая неделя: 20.07.2026 - 26.07.2026"
+          - generic [ref=f8e96]:
+            - generic [ref=f8e97] [cursor=pointer]: Выберите смену
+            - generic [ref=f8e101] [cursor=pointer]: Выберите предмет
+            - generic [ref=f8e105] [cursor=pointer]: Выберите преподавателя
+    - generic [ref=f8e112]:
+      - paragraph [ref=f8e113]:
+        - text: Мы используем файлы cookie для улучшения вашего опыта. Нажимая «Принять», вы соглашаетесь с нашей
+        - link "Политикой конфиденциальности" [ref=f8e114] [cursor=pointer]:
+          - /url: /privacy-policy
+        - text: .
+      - button "Принять" [ref=f8e115] [cursor=pointer]
+  - generic [ref=f8e116]:
+    - generic "Toggle devtools panel" [ref=f8e117] [cursor=pointer]
+    - generic "Toggle Component Inspector" [ref=f8e123] [cursor=pointer]

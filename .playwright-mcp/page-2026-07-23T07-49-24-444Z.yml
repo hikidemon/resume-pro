@@ -1,0 +1,510 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "NO NEBULA ODYSSEY" [ref=e4] [cursor=pointer]:
+        - /url: /
+        - generic [ref=e5]: "NO"
+        - heading "NEBULA ODYSSEY" [level=1] [ref=e7]
+      - navigation "Main" [ref=e8]:
+        - list [ref=e10]:
+          - listitem [ref=e11]:
+            - button "Game" [ref=e12] [cursor=pointer]
+          - listitem [ref=e15]:
+            - link "Marketplace" [ref=e16] [cursor=pointer]:
+              - /url: /marketplace
+          - listitem [ref=e17]:
+            - link "Community" [ref=e18] [cursor=pointer]:
+              - /url: /community
+          - listitem [ref=e19]:
+            - link "Support" [ref=e20] [cursor=pointer]:
+              - /url: /support
+      - generic [ref=e21]:
+        - generic [ref=e22]:
+          - link [ref=e23] [cursor=pointer]:
+            - /url: https://discord.gg
+            - button [ref=e24]
+          - link [ref=e25] [cursor=pointer]:
+            - /url: https://twitter.com
+            - button [ref=e26]
+          - link [ref=e27] [cursor=pointer]:
+            - /url: https://youtube.com
+            - button [ref=e28]
+        - button "PLAY NOW" [ref=e29] [cursor=pointer]
+  - main [ref=e30]:
+    - generic [ref=e31]:
+      - img "Space background" [ref=e33]
+      - generic [ref=e36]:
+        - generic [ref=e37]:
+          - generic [ref=e38]: REVOLUTIONARY 3D SPACE ADVENTURE
+          - heading "NEBULA ODYSSEY" [level=1] [ref=e39]
+          - paragraph [ref=e40]: Forge your path across the cosmos in a procedurally generated universe that evolves with your journey.
+          - generic [ref=e41]:
+            - button "PLAY NOW" [ref=e42] [cursor=pointer]
+            - button "WATCH TRAILER" [ref=e43] [cursor=pointer]
+          - generic [ref=e44]:
+            - generic [ref=e49]:
+              - heading "Evolving Universe" [level=3] [ref=e50]
+              - paragraph [ref=e51]: Cosmos transforms based on your actions
+            - generic [ref=e56]:
+              - heading "Unique Skins" [level=3] [ref=e57]
+              - paragraph [ref=e58]: Customize your character and ships
+            - generic [ref=e63]:
+              - heading "Global Community" [level=3] [ref=e64]
+              - paragraph [ref=e65]: Join millions exploring the cosmos
+        - generic [ref=e67]:
+          - img "Nebula Odyssey Spaceship" [ref=e68]
+          - generic [ref=e70]:
+            - heading "The Nebula Voyager" [level=3] [ref=e71]
+            - paragraph [ref=e72]: Your primary vessel for exploring the vast cosmos. Upgradable with advanced technology and customizable with unique skins.
+    - generic [ref=e80]:
+      - generic [ref=e81]:
+        - generic [ref=e82]: UNIQUE GAMEPLAY
+        - heading "Redefining Space Exploration" [level=2] [ref=e83]
+        - paragraph [ref=e84]: Nebula Odyssey offers a truly immersive 3D experience with innovative features not found in any other space game.
+      - generic [ref=e86]:
+        - generic [ref=e88]:
+          - heading "Cosmic Evolution System" [level=3] [ref=e92]
+          - paragraph [ref=e93]: A revolutionary engine where celestial bodies actually evolve over time based on player actions and cosmic events. Your decisions will shape the universe itself.
+        - generic [ref=e95]:
+          - heading "Extensive Customization" [level=3] [ref=e99]
+          - paragraph [ref=e100]: Choose from hundreds of unique skins and parts for your ships, bases, and characters. Express yourself across the cosmos with rare collectible items.
+        - generic [ref=e102]:
+          - heading "Advanced Ship Engineering" [level=3] [ref=e106]
+          - paragraph [ref=e107]: Design and build custom spacecraft with components that affect real physics-based performance. Trade speed for defense or create a balanced exploration vessel.
+        - generic [ref=e109]:
+          - heading "Dynamic Mission System" [level=3] [ref=e113]
+          - paragraph [ref=e114]: No two quests are the same. Our procedural mission generator creates unique objectives based on the state of the universe and your player history.
+        - generic [ref=e116]:
+          - heading "Planetary Colonization" [level=3] [ref=e120]
+          - paragraph [ref=e121]: Discover and claim planets for resource extraction and base building. Form alliances with other players to create flourishing cosmic colonies.
+        - generic [ref=e123]:
+          - heading "Cross-Platform Multiplayer" [level=3] [ref=e127]
+          - paragraph [ref=e128]: Seamless integration allows players across all platforms to explore together. Join massive community events that shape the future of the game universe.
+      - generic [ref=e130]:
+        - generic [ref=e131]:
+          - generic [ref=e132]: THE FUTURE OF GAMING
+          - heading "Cosmic Evolution Engine" [level=2] [ref=e133]
+          - paragraph [ref=e134]: At the heart of Nebula Odyssey is our revolutionary Cosmic Evolution Engine, where the universe actually evolves in real-time based on all player actions.
+          - list [ref=e135]:
+            - listitem [ref=e136]:
+              - generic [ref=e137]: ✓
+              - generic [ref=e139]:
+                - heading "Dynamic Star Systems" [level=4] [ref=e140]
+                - paragraph [ref=e141]: Stars age and evolve, affecting their planets and resources
+            - listitem [ref=e142]:
+              - generic [ref=e143]: ✓
+              - generic [ref=e145]:
+                - heading "Emergent Life" [level=4] [ref=e146]
+                - paragraph [ref=e147]: Planets can develop new lifeforms based on player terraforming
+            - listitem [ref=e148]:
+              - generic [ref=e149]: ✓
+              - generic [ref=e151]:
+                - heading "Faction Influences" [level=4] [ref=e152]
+                - paragraph [ref=e153]: Player alliances shape political landscapes and trade routes
+        - img "Cosmic Evolution Engine" [ref=e156]
+    - generic [ref=e160]:
+      - generic [ref=e161]:
+        - generic [ref=e162]: CUSTOMIZATION & PERSONALIZATION
+        - heading "Marketplace" [level=2] [ref=e163]
+        - paragraph [ref=e164]: Stand out in the cosmos with unique ships, characters, and stations. Express yourself with our vast collection of premium cosmetic items.
+      - generic [ref=e165]:
+        - tablist [ref=e167]:
+          - tab "Ships" [selected] [ref=e168] [cursor=pointer]
+          - tab "Characters" [ref=e169] [cursor=pointer]
+          - tab "Stations" [ref=e170] [cursor=pointer]
+        - tabpanel "Ships" [ref=e171]:
+          - region [ref=e172]:
+            - generic [ref=e174]:
+              - group [ref=e175]:
+                - generic [ref=e177]:
+                  - generic [ref=e178]:
+                    - 'img "Nebula Voyager: Aurora" [ref=e179]'
+                    - generic [ref=e180]: Rare
+                  - generic [ref=e181]:
+                    - 'heading "Nebula Voyager: Aurora" [level=3] [ref=e182]'
+                    - generic [ref=e183]:
+                      - generic [ref=e184]:
+                        - generic [ref=e185]: ★
+                        - generic [ref=e186]: 2,500
+                        - generic [ref=e187]: credits
+                      - button [ref=e188] [cursor=pointer]
+              - group [ref=e189]:
+                - generic [ref=e191]:
+                  - generic [ref=e192]:
+                    - 'img "Stellar Drifter: Obsidian" [ref=e193]'
+                    - generic [ref=e194]: Epic
+                  - generic [ref=e195]:
+                    - 'heading "Stellar Drifter: Obsidian" [level=3] [ref=e196]'
+                    - generic [ref=e197]:
+                      - generic [ref=e198]:
+                        - generic [ref=e199]: ★
+                        - generic [ref=e200]: 4,000
+                        - generic [ref=e201]: credits
+                      - button [ref=e202] [cursor=pointer]
+              - group [ref=e203]:
+                - generic [ref=e205]:
+                  - generic [ref=e206]:
+                    - 'img "Cosmic Serpent: Luminous" [ref=e207]'
+                    - generic [ref=e208]: Rare
+                  - generic [ref=e209]:
+                    - 'heading "Cosmic Serpent: Luminous" [level=3] [ref=e210]'
+                    - generic [ref=e211]:
+                      - generic [ref=e212]:
+                        - generic [ref=e213]: ★
+                        - generic [ref=e214]: 3,200
+                        - generic [ref=e215]: credits
+                      - button [ref=e216] [cursor=pointer]
+              - group [ref=e217]:
+                - generic [ref=e219]:
+                  - generic [ref=e220]:
+                    - 'img "Void Runner: Celestial" [ref=e221]'
+                    - generic [ref=e222]: Legendary
+                  - generic [ref=e223]:
+                    - 'heading "Void Runner: Celestial" [level=3] [ref=e224]'
+                    - generic [ref=e225]:
+                      - generic [ref=e226]:
+                        - generic [ref=e227]: ★
+                        - generic [ref=e228]: 5,500
+                        - generic [ref=e229]: credits
+                      - button [ref=e230] [cursor=pointer]
+            - button "Previous slide" [disabled]
+            - button "Next slide" [disabled]
+          - button "View All Ship Skins" [ref=e232] [cursor=pointer]
+      - generic [ref=e234]:
+        - generic [ref=e235]:
+          - heading "Stellar Credit System" [level=3] [ref=e236]
+          - paragraph [ref=e237]: Easily purchase Stellar Credits to acquire premium cosmetic items, ships, characters, and more. Our secure payment system supports multiple methods.
+          - generic [ref=e238]:
+            - generic [ref=e239]:
+              - generic [ref=e240]: Credit Card
+              - generic [ref=e244]: PayPal
+              - generic [ref=e248]: Google Pay
+              - generic [ref=e252]: Apple Pay
+              - generic [ref=e256]: Crypto
+            - generic [ref=e260]:
+              - button "Purchase Credits" [ref=e261] [cursor=pointer]
+              - button "Learn More" [ref=e262] [cursor=pointer]
+        - generic [ref=e263]:
+          - heading "Premium Bundles" [level=3] [ref=e264]
+          - generic [ref=e265]:
+            - generic [ref=e268]:
+              - generic [ref=e269]:
+                - heading "Explorer Pack" [level=4] [ref=e270]
+                - generic [ref=e271]: 20% OFF
+              - list [ref=e272]:
+                - listitem [ref=e273]:
+                  - generic [ref=e274]: ✓
+                  - text: 15,000 Stellar Credits
+                - listitem [ref=e275]:
+                  - generic [ref=e276]: ✓
+                  - text: Exclusive Explorer Ship Skin
+                - listitem [ref=e277]:
+                  - generic [ref=e278]: ✓
+                  - text: 30-Day Resource Boost
+              - generic [ref=e279]:
+                - generic [ref=e280]:
+                  - generic [ref=e281]: $39.99
+                  - generic [ref=e282]: $49.99
+                - button "Purchase" [ref=e283] [cursor=pointer]
+            - generic [ref=e286]:
+              - generic [ref=e287]:
+                - heading "Commander Pack" [level=4] [ref=e288]
+                - generic [ref=e289]: 30% OFF
+              - list [ref=e290]:
+                - listitem [ref=e291]:
+                  - generic [ref=e292]: ✓
+                  - text: 50,000 Stellar Credits
+                - listitem [ref=e293]:
+                  - generic [ref=e294]: ✓
+                  - text: Legendary Commander Ship
+                - listitem [ref=e295]:
+                  - generic [ref=e296]: ✓
+                  - text: 2 Character Skins
+                - listitem [ref=e297]:
+                  - generic [ref=e298]: ✓
+                  - text: 90-Day Resource Boost
+              - generic [ref=e299]:
+                - generic [ref=e300]:
+                  - generic [ref=e301]: $89.99
+                  - generic [ref=e302]: $129.99
+                - button "Purchase" [ref=e303] [cursor=pointer]
+    - generic [ref=e306]:
+      - generic [ref=e307]:
+        - generic [ref=e308]: JOIN THE ADVENTURE
+        - heading "Vibrant Community" [level=2] [ref=e309]
+        - paragraph [ref=e310]: Connect with millions of explorers across the cosmos. Participate in events, join alliances, and shape the future of the Nebula Odyssey universe.
+      - generic [ref=e311]:
+        - generic [ref=e312]:
+          - generic [ref=e313]:
+            - heading "Connect With Us" [level=3] [ref=e314]
+            - generic [ref=e315]:
+              - button "Discord" [ref=e316] [cursor=pointer]
+              - button "Twitter" [ref=e318] [cursor=pointer]
+              - button "Twitch" [ref=e320] [cursor=pointer]
+              - button "YouTube" [ref=e322] [cursor=pointer]
+              - button "Reddit" [ref=e324] [cursor=pointer]
+          - generic [ref=e326]:
+            - heading "Player Testimonials" [level=3] [ref=e327]
+            - generic [ref=e328]:
+              - generic [ref=e329]:
+                - generic [ref=e330]:
+                  - generic [ref=e331]: Co
+                  - generic [ref=e333]:
+                    - heading "CosmicExplorer" [level=4] [ref=e334]
+                    - paragraph [ref=e335]: Veteran Explorer
+                - blockquote [ref=e336]: "\"Nebula Odyssey completely redefined what a space game can be. The Cosmic Evolution Engine creates truly unique experiences every time I play.\""
+                - separator [ref=e337]
+              - generic [ref=e338]:
+                - generic [ref=e339]:
+                  - generic [ref=e340]: St
+                  - generic [ref=e342]:
+                    - heading "StardustTrader" [level=4] [ref=e343]
+                    - paragraph [ref=e344]: Guild Leader
+                - blockquote [ref=e345]: "\"The customization options are incredible. I've spent hours perfecting my fleet, and the economic system makes trading both strategic and rewarding.\""
+                - separator [ref=e346]
+              - generic [ref=e347]:
+                - generic [ref=e348]:
+                  - generic [ref=e349]: Vo
+                  - generic [ref=e351]:
+                    - heading "VoidWalker" [level=4] [ref=e352]
+                    - paragraph [ref=e353]: Alliance Commander
+                - blockquote [ref=e354]: "\"The community events bring players together in ways I've never experienced in other games. Made so many friends exploring the universe together.\""
+        - generic [ref=e355]:
+          - heading "Upcoming Events" [level=3] [ref=e356]
+          - generic [ref=e357]:
+            - generic [ref=e359]:
+              - img "Celestial Tournament" [ref=e361]
+              - generic [ref=e362]:
+                - heading "Celestial Tournament" [level=4] [ref=e363]
+                - generic [ref=e364]:
+                  - generic [ref=e365]: April 15, 2025 at 18:00 UTC
+                  - generic [ref=e369]: 1,280 Registered
+                - paragraph [ref=e373]: Compete against the best pilots in the galaxy in our monthly ship racing competition. Exclusive rewards for top performers.
+                - generic [ref=e374]:
+                  - button "Register" [ref=e375] [cursor=pointer]
+                  - button "Remind Me" [ref=e376] [cursor=pointer]
+            - generic [ref=e378]:
+              - img "Galactic Trade Summit" [ref=e380]
+              - generic [ref=e381]:
+                - heading "Galactic Trade Summit" [level=4] [ref=e382]
+                - generic [ref=e383]:
+                  - generic [ref=e384]: April 22, 2025 at 15:00 UTC
+                  - generic [ref=e388]: 850 Registered
+                - paragraph [ref=e392]: Join alliance leaders and top traders to establish new trade routes and forge economic alliances.
+                - generic [ref=e393]:
+                  - button "Register" [ref=e394] [cursor=pointer]
+                  - button "Remind Me" [ref=e395] [cursor=pointer]
+            - generic [ref=e397]:
+              - img "Nebula Odyssey Dev Talk" [ref=e399]
+              - generic [ref=e400]:
+                - heading "Nebula Odyssey Dev Talk" [level=4] [ref=e401]
+                - generic [ref=e402]:
+                  - generic [ref=e403]: May 5, 2025 at 19:00 UTC
+                  - generic [ref=e407]: 3,200 Registered
+                - paragraph [ref=e411]: Our development team reveals upcoming features and answers community questions about the Cosmic Evolution Engine.
+                - generic [ref=e412]:
+                  - button "Register" [ref=e413] [cursor=pointer]
+                  - button "Remind Me" [ref=e414] [cursor=pointer]
+          - button "View All Community Events" [ref=e416] [cursor=pointer]
+      - generic [ref=e418]:
+        - generic [ref=e419]:
+          - heading "Join Our Alliance Program" [level=3] [ref=e420]
+          - paragraph [ref=e421]: "Create or join an alliance of players to establish your presence in the cosmos. Alliances get special benefits, including:"
+          - list [ref=e422]:
+            - listitem [ref=e423]:
+              - generic [ref=e424]: ✓
+              - generic [ref=e426]:
+                - heading "Alliance Space Stations" [level=4] [ref=e427]
+                - paragraph [ref=e428]: Build and customize shared headquarters
+            - listitem [ref=e429]:
+              - generic [ref=e430]: ✓
+              - generic [ref=e432]:
+                - heading "Resource Sharing" [level=4] [ref=e433]
+                - paragraph [ref=e434]: Pool discoveries and resources with your team
+            - listitem [ref=e435]:
+              - generic [ref=e436]: ✓
+              - generic [ref=e438]:
+                - heading "Alliance-Only Events" [level=4] [ref=e439]
+                - paragraph [ref=e440]: Participate in exclusive large-scale missions
+          - button "Learn More" [ref=e441] [cursor=pointer]
+        - img "Alliance Space Station" [ref=e444]
+    - generic [ref=e448]:
+      - generic [ref=e449]:
+        - generic [ref=e450]: GET STARTED
+        - heading "Download & Play" [level=2] [ref=e451]
+        - paragraph [ref=e452]: Nebula Odyssey is available on multiple platforms. Download now and start your cosmic adventure.
+      - generic [ref=e453]:
+        - generic [ref=e454]:
+          - button "Windows" [ref=e455] [cursor=pointer]
+          - button "macOS" [ref=e457] [cursor=pointer]
+          - button "PlayStation 5" [ref=e459] [cursor=pointer]
+          - button "Xbox Series X|S" [ref=e461] [cursor=pointer]
+          - button "Steam" [ref=e463] [cursor=pointer]
+        - generic [ref=e465]:
+          - button "Download Now" [ref=e466] [cursor=pointer]
+          - button "View All Platforms" [ref=e467] [cursor=pointer]
+      - generic [ref=e468]:
+        - heading "System Requirements" [level=3] [ref=e469]
+        - generic [ref=e470]:
+          - tablist [ref=e472]:
+            - tab "PC" [selected] [ref=e473] [cursor=pointer]
+            - tab "Mac" [ref=e476] [cursor=pointer]
+            - tab "PlayStation 5" [ref=e479] [cursor=pointer]
+            - tab "Xbox Series X|S" [ref=e482] [cursor=pointer]
+          - tabpanel "PC" [ref=e485]:
+            - generic [ref=e486]:
+              - generic [ref=e487]:
+                - heading "Minimum Requirements" [level=4] [ref=e488]
+                - list [ref=e489]:
+                  - listitem [ref=e490]:
+                    - generic [ref=e491]: "OS:"
+                    - generic [ref=e492]: Windows 10 64-bit
+                  - listitem [ref=e493]:
+                    - generic [ref=e494]: "Processor:"
+                    - generic [ref=e495]: Intel Core i5-8400 / AMD Ryzen 5 2600
+                  - listitem [ref=e496]:
+                    - generic [ref=e497]: "Memory:"
+                    - generic [ref=e498]: 16 GB RAM
+                  - listitem [ref=e499]:
+                    - generic [ref=e500]: "Graphics:"
+                    - generic [ref=e501]: NVIDIA GTX 1060 6GB / AMD RX 580 8GB
+                  - listitem [ref=e502]:
+                    - generic [ref=e503]: "DirectX:"
+                    - generic [ref=e504]: Version 12
+                  - listitem [ref=e505]:
+                    - generic [ref=e506]: "Storage:"
+                    - generic [ref=e507]: 70 GB available space
+                  - listitem [ref=e508]:
+                    - generic [ref=e509]: "Network:"
+                    - generic [ref=e510]: Broadband Internet connection
+              - generic [ref=e511]:
+                - heading "Recommended Requirements" [level=4] [ref=e512]
+                - list [ref=e513]:
+                  - listitem [ref=e514]:
+                    - generic [ref=e515]: "OS:"
+                    - generic [ref=e516]: Windows 10/11 64-bit
+                  - listitem [ref=e517]:
+                    - generic [ref=e518]: "Processor:"
+                    - generic [ref=e519]: Intel Core i7-10700K / AMD Ryzen 7 5800X
+                  - listitem [ref=e520]:
+                    - generic [ref=e521]: "Memory:"
+                    - generic [ref=e522]: 32 GB RAM
+                  - listitem [ref=e523]:
+                    - generic [ref=e524]: "Graphics:"
+                    - generic [ref=e525]: NVIDIA RTX 3070 / AMD RX 6800 XT
+                  - listitem [ref=e526]:
+                    - generic [ref=e527]: "DirectX:"
+                    - generic [ref=e528]: Version 12
+                  - listitem [ref=e529]:
+                    - generic [ref=e530]: "Storage:"
+                    - generic [ref=e531]: 70 GB SSD
+                  - listitem [ref=e532]:
+                    - generic [ref=e533]: "Network:"
+                    - generic [ref=e534]: Broadband Internet connection
+        - generic [ref=e535]:
+          - generic [ref=e536]:
+            - generic [ref=e537]: "!"
+            - heading "Important Notes" [level=3] [ref=e539]
+          - list [ref=e540]:
+            - listitem [ref=e541]:
+              - generic [ref=e542]: •
+              - generic [ref=e543]: An internet connection is required for installation and updates.
+            - listitem [ref=e544]:
+              - generic [ref=e545]: •
+              - generic [ref=e546]: Cross-play functionality is available across all platforms.
+            - listitem [ref=e547]:
+              - generic [ref=e548]: •
+              - generic [ref=e549]: A Nebula Odyssey account is required for cross-platform progression.
+            - listitem [ref=e550]:
+              - generic [ref=e551]: •
+              - generic [ref=e552]: Virtual Reality features require compatible VR headsets.
+  - contentinfo [ref=e553]:
+    - generic [ref=e554]:
+      - generic [ref=e555]:
+        - generic [ref=e556]:
+          - link "NO NEBULA ODYSSEY" [ref=e557] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e558]: "NO"
+            - heading "NEBULA ODYSSEY" [level=1] [ref=e560]
+          - paragraph [ref=e561]: Forge your path across the cosmos in a procedurally generated universe that evolves with your journey. The ultimate 3D space adventure.
+          - generic [ref=e562]:
+            - link [ref=e563] [cursor=pointer]:
+              - /url: https://discord.gg
+              - button [ref=e564]
+            - link [ref=e565] [cursor=pointer]:
+              - /url: https://twitter.com
+              - button [ref=e566]
+            - link [ref=e567] [cursor=pointer]:
+              - /url: https://youtube.com
+              - button [ref=e568]
+            - link [ref=e569] [cursor=pointer]:
+              - /url: https://twitch.tv
+              - button [ref=e570]
+            - link [ref=e571] [cursor=pointer]:
+              - /url: https://reddit.com
+              - button [ref=e572]
+        - generic [ref=e573]:
+          - heading "Game" [level=3] [ref=e574]
+          - list [ref=e575]:
+            - listitem [ref=e576]:
+              - link "Features" [ref=e577] [cursor=pointer]:
+                - /url: /features
+            - listitem [ref=e578]:
+              - link "Gameplay" [ref=e579] [cursor=pointer]:
+                - /url: /gameplay
+            - listitem [ref=e580]:
+              - link "Ships & Vehicles" [ref=e581] [cursor=pointer]:
+                - /url: /ships
+            - listitem [ref=e582]:
+              - link "Planets & Galaxies" [ref=e583] [cursor=pointer]:
+                - /url: /planets
+            - listitem [ref=e584]:
+              - link "Roadmap" [ref=e585] [cursor=pointer]:
+                - /url: /roadmap
+        - generic [ref=e586]:
+          - heading "Marketplace" [level=3] [ref=e587]
+          - list [ref=e588]:
+            - listitem [ref=e589]:
+              - link "Ship Skins" [ref=e590] [cursor=pointer]:
+                - /url: /marketplace/skins
+            - listitem [ref=e591]:
+              - link "Characters" [ref=e592] [cursor=pointer]:
+                - /url: /marketplace/characters
+            - listitem [ref=e593]:
+              - link "Ship Upgrades" [ref=e594] [cursor=pointer]:
+                - /url: /marketplace/upgrades
+            - listitem [ref=e595]:
+              - link "Special Bundles" [ref=e596] [cursor=pointer]:
+                - /url: /marketplace/bundles
+            - listitem [ref=e597]:
+              - link "Stellar Credits" [ref=e598] [cursor=pointer]:
+                - /url: /marketplace/currency
+        - generic [ref=e599]:
+          - heading "Support" [level=3] [ref=e600]
+          - list [ref=e601]:
+            - listitem [ref=e602]:
+              - link "FAQ" [ref=e603] [cursor=pointer]:
+                - /url: /support/faq
+            - listitem [ref=e604]:
+              - link "Contact Us" [ref=e605] [cursor=pointer]:
+                - /url: /support/contact
+            - listitem [ref=e606]:
+              - link "Submit a Ticket" [ref=e607] [cursor=pointer]:
+                - /url: /support/ticket
+            - listitem [ref=e608]:
+              - link "Terms of Service" [ref=e609] [cursor=pointer]:
+                - /url: /legal/terms
+            - listitem [ref=e610]:
+              - link "Privacy Policy" [ref=e611] [cursor=pointer]:
+                - /url: /legal/privacy
+      - generic [ref=e612]:
+        - paragraph [ref=e613]: © 2025 Nebula Odyssey. All rights reserved.
+        - generic [ref=e614]:
+          - link "Terms" [ref=e615] [cursor=pointer]:
+            - /url: /legal/terms
+          - link "Privacy" [ref=e616] [cursor=pointer]:
+            - /url: /legal/privacy
+          - link "Cookies" [ref=e617] [cursor=pointer]:
+            - /url: /legal/cookies
+  - region "Notifications (F8)":
+    - list

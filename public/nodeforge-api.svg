@@ -1,0 +1,39 @@
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="800" height="600" fill="#1a1b26"/>
+  <rect x="0" y="0" width="800" height="40" fill="#24253a"/>
+  <circle cx="20" cy="20" r="6" fill="#ff5555"/>
+  <circle cx="40" cy="20" r="6" fill="#f1fa8c"/>
+  <circle cx="60" cy="20" r="6" fill="#50fa7b"/>
+  <text x="100" y="26" fill="#6272a4" font-family="monospace" font-size="14">GET /api/users — 200 OK</text>
+  <text x="30" y="80" fill="#c678dd" font-family="monospace" font-size="14">fetch('/api/users', {</text>
+  <text x="50" y="105" fill="#f1fa8c" font-family="monospace" font-size="14">method:</text>
+  <text x="130" y="105" fill="#8be9fd" font-family="monospace" font-size="14">'GET',</text>
+  <text x="50" y="130" fill="#f1fa8c" font-family="monospace" font-size="14">headers:</text>
+  <text x="130" y="130" fill="#f1fa8c" font-family="monospace" font-size="14">{</text>
+  <text x="170" y="155" fill="#8be9fd" font-family="monospace" font-size="14">'Authorization':</text>
+  <text x="330" y="155" fill="#f1fa8c" font-family="monospace" font-size="14">`Bearer</text>
+  <text x="470" y="155" fill="#50fa7b" font-family="monospace" font-size="14">${token}</text>
+  <text x="520" y="155" fill="#f1fa8c" font-family="monospace" font-size="14">`,</text>
+  <text x="130" y="180" fill="#ff79c6" font-family="monospace" font-size="14">}</text>
+  <text x="30" y="205" fill="#ff79c6" font-family="monospace" font-size="14">})</text>
+  <line x1="30" y1="225" x2="770" y2="225" stroke="#44475a" stroke-width="1"/>
+  <text x="30" y="260" fill="#50fa7b" font-family="monospace" font-size="14">Response 200</text>
+  <text x="30" y="295" fill="#ff79c6" font-family="monospace" font-size="14">[</text>
+  <text x="50" y="320" fill="#ff79c6" font-family="monospace" font-size="14">{</text>
+  <text x="90" y="345" fill="#f1fa8c" font-family="monospace" font-size="14">"id":</text>
+  <text x="150" y="345" fill="#bd93f9" font-family="monospace" font-size="14">1,</text>
+  <text x="90" y="370" fill="#f1fa8c" font-family="monospace" font-size="14">"name":</text>
+  <text x="190" y="370" fill="#8be9fd" font-family="monospace" font-size="14">"Alice",</text>
+  <text x="90" y="395" fill="#f1fa8c" font-family="monospace" font-size="14">"email":</text>
+  <text x="190" y="395" fill="#8be9fd" font-family="monospace" font-size="14">"alice@example.com"</text>
+  <text x="50" y="420" fill="#ff79c6" font-family="monospace" font-size="14">},</text>
+  <text x="50" y="445" fill="#ff79c6" font-family="monospace" font-size="14">{</text>
+  <text x="90" y="470" fill="#f1fa8c" font-family="monospace" font-size="14">"id":</text>
+  <text x="150" y="470" fill="#bd93f9" font-family="monospace" font-size="14">2,</text>
+  <text x="90" y="495" fill="#f1fa8c" font-family="monospace" font-size="14">"name":</text>
+  <text x="190" y="495" fill="#8be9fd" font-family="monospace" font-size="14">"Bob",</text>
+  <text x="90" y="520" fill="#f1fa8c" font-family="monospace" font-size="14">"email":</text>
+  <text x="190" y="520" fill="#8be9fd" font-family="monospace" font-size="14">"bob@example.com"</text>
+  <text x="50" y="545" fill="#ff79c6" font-family="monospace" font-size="14">}</text>
+  <text x="30" y="570" fill="#ff79c6" font-family="monospace" font-size="14">]</text>
+</svg>

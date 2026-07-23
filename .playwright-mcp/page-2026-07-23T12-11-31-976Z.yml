@@ -1,0 +1,59 @@
+- generic [active] [ref=f10e1]:
+  - generic [ref=f10e3]:
+    - generic [ref=f10e6]:
+      - banner [ref=f10e7]:
+        - generic [ref=f10e8]:
+          - button "Войти" [ref=f10e9] [cursor=pointer]
+          - button "Регистрация" [ref=f10e11] [cursor=pointer]
+        - superscript [ref=f10e20] [cursor=pointer]: "3"
+        - generic [ref=f10e21]:
+          - checkbox
+        - img "Профиль" [ref=f10e29] [cursor=pointer]
+      - generic [ref=f10e32]:
+        - complementary [ref=f10e33]:
+          - generic [ref=f10e34] [cursor=pointer]:
+            - img "toggle" [ref=f10e35]
+            - generic [ref=f10e36]: Изумрудный город
+          - generic [ref=f10e37] [cursor=pointer]: Новости
+          - generic [ref=f10e42] [cursor=pointer]: Расписание
+          - generic [ref=f10e47] [cursor=pointer]: Мероприятия
+          - generic [ref=f10e52] [cursor=pointer]: Наставники
+          - generic [ref=f10e57] [cursor=pointer]: Ученики
+          - generic [ref=f10e64] [cursor=pointer]: Программы
+          - generic [ref=f10e70] [cursor=pointer]: Мы в VK
+          - generic [ref=f10e75] [cursor=pointer]: Telegram Бот
+          - generic [ref=f10e80] [cursor=pointer]: Группы
+          - generic [ref=f10e87] [cursor=pointer]: Мои дети
+        - generic [ref=f10e94]:
+          - generic [ref=f10e98]:
+            - generic [ref=f10e99]:
+              - img "Teacher avatar" [ref=f10e101]
+              - heading "Ламеев Валерий Иванович" [level=3] [ref=f10e104]
+            - generic [ref=f10e106]:
+              - heading "Профессор математики" [level=6] [ref=f10e107]
+              - paragraph [ref=f10e109]: Опытный преподаватель с 20-летним стажем. Автор множества научных работ.
+              - generic [ref=f10e110]:
+                - generic [ref=f10e111]: Математика
+                - generic [ref=f10e113]: Алгебра
+                - generic [ref=f10e115]: Геометрия
+          - generic [ref=f10e123]:
+            - generic [ref=f10e124]:
+              - img "Teacher avatar" [ref=f10e126]
+              - heading "Ламеев Валерий Иванович" [level=3] [ref=f10e129]
+            - generic [ref=f10e131]:
+              - heading "Профессор математики" [level=6] [ref=f10e132]
+              - paragraph [ref=f10e134]: Опытный преподаватель с 20-летним стажем. Автор множества научных работ.
+              - generic [ref=f10e135]:
+                - generic [ref=f10e136]: Математика
+                - generic [ref=f10e138]: Алгебра
+                - generic [ref=f10e140]: Геометрия
+    - generic [ref=f10e145]:
+      - paragraph [ref=f10e146]:
+        - text: Мы используем файлы cookie для улучшения вашего опыта. Нажимая «Принять», вы соглашаетесь с нашей
+        - link "Политикой конфиденциальности" [ref=f10e147] [cursor=pointer]:
+          - /url: /privacy-policy
+        - text: .
+      - button "Принять" [ref=f10e148] [cursor=pointer]
+  - generic [ref=f10e149]:
+    - generic "Toggle devtools panel" [ref=f10e150] [cursor=pointer]
+    - generic "Toggle Component Inspector" [ref=f10e156] [cursor=pointer]

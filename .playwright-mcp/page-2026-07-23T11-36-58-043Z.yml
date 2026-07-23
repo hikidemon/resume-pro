@@ -1,0 +1,135 @@
+- generic [active] [ref=f11e1]:
+  - generic [ref=f11e2]:
+    - region "Notifications (F8)":
+      - list
+    - generic [ref=f11e3]:
+      - generic [ref=f11e4]:
+        - generic [ref=f11e5]:
+          - heading "DarkVerse" [level=1] [ref=f11e7]
+          - button [ref=f11e8] [cursor=pointer]
+        - navigation [ref=f11e12]:
+          - list [ref=f11e13]:
+            - listitem [ref=f11e14]:
+              - link "Analytics" [ref=f11e15] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=f11e23]:
+              - link "E-commerce" [ref=f11e24] [cursor=pointer]:
+                - /url: /ecommerce
+            - listitem [ref=f11e31]:
+              - link "Finance" [ref=f11e32] [cursor=pointer]:
+                - /url: /finance
+            - listitem [ref=f11e38]:
+              - link "Developer" [ref=f11e39] [cursor=pointer]:
+                - /url: /developer
+      - main [ref=f11e45]:
+        - generic [ref=f11e46]:
+          - heading "Finance Dashboard" [level=1] [ref=f11e47]
+          - paragraph [ref=f11e48]: Track your finances and budget progress
+        - generic [ref=f11e49]:
+          - generic [ref=f11e54]:
+            - paragraph [ref=f11e55]: Total Balance
+            - heading "$24,563" [level=3] [ref=f11e56]
+            - generic [ref=f11e57]: +$1,256 since last month
+          - generic [ref=f11e69]:
+            - paragraph [ref=f11e70]: Monthly Income
+            - heading "$7,245" [level=3] [ref=f11e71]
+            - generic [ref=f11e72]: +12% since last month
+          - generic [ref=f11e85]:
+            - paragraph [ref=f11e86]: Monthly Expenses
+            - heading "$4,385" [level=3] [ref=f11e87]
+            - generic [ref=f11e88]: "-3% since last month"
+          - generic [ref=f11e100]:
+            - paragraph [ref=f11e101]: Savings Rate
+            - heading "39%" [level=3] [ref=f11e102]
+            - generic [ref=f11e103]: +5% since last month
+        - generic [ref=f11e112]:
+          - generic [ref=f11e114]:
+            - heading "Income vs Expenses" [level=3] [ref=f11e116]
+            - generic [ref=f11e118]:
+              - tablist [ref=f11e119]:
+                - tab "Monthly" [selected] [ref=f11e120] [cursor=pointer]
+                - tab "Quarterly" [ref=f11e121] [cursor=pointer]
+                - tab "Yearly" [ref=f11e122] [cursor=pointer]
+              - tabpanel "Monthly" [ref=f11e123]:
+                - generic [ref=f11e125]:
+                  - img [ref=f11e126]:
+                    - generic [ref=f11e131]:
+                      - generic [ref=f11e132]: Jan
+                      - generic [ref=f11e134]: Feb
+                      - generic [ref=f11e136]: Mar
+                      - generic [ref=f11e138]: Apr
+                      - generic [ref=f11e140]: May
+                      - generic [ref=f11e142]: Jun
+                      - generic [ref=f11e144]: Jul
+                      - generic [ref=f11e146]: Aug
+                    - generic [ref=f11e149]:
+                      - generic [ref=f11e150]: "0"
+                      - generic [ref=f11e152]: "2000"
+                      - generic [ref=f11e154]: "4000"
+                      - generic [ref=f11e156]: "6000"
+                      - generic [ref=f11e158]: "8000"
+                  - list [ref=f11e165]:
+                    - listitem [ref=f11e166]: income
+                    - listitem [ref=f11e169]: expenses
+          - heading "Expenses Breakdown" [level=3] [ref=f11e175]
+        - generic [ref=f11e181]:
+          - generic [ref=f11e183]:
+            - heading "Savings Goals" [level=3] [ref=f11e185]
+            - generic [ref=f11e187]:
+              - generic [ref=f11e188]:
+                - generic [ref=f11e189]:
+                  - generic [ref=f11e190]: Emergency Fund
+                  - generic [ref=f11e191]: $8 000 / $10 000
+                - progressbar [ref=f11e192]
+                - paragraph [ref=f11e194]: 80% of goal reached
+              - generic [ref=f11e195]:
+                - generic [ref=f11e196]:
+                  - generic [ref=f11e197]: New Car
+                  - generic [ref=f11e198]: $12 000 / $30 000
+                - progressbar [ref=f11e199]
+                - paragraph [ref=f11e201]: 40% of goal reached
+              - generic [ref=f11e202]:
+                - generic [ref=f11e203]:
+                  - generic [ref=f11e204]: Vacation
+                  - generic [ref=f11e205]: $2 000 / $5 000
+                - progressbar [ref=f11e206]
+                - paragraph [ref=f11e208]: 40% of goal reached
+          - generic [ref=f11e210]:
+            - heading "Recent Transactions" [level=3] [ref=f11e212]
+            - generic [ref=f11e214]:
+              - generic [ref=f11e215]:
+                - generic [ref=f11e216]:
+                  - paragraph [ref=f11e217]: Amazon
+                  - paragraph [ref=f11e218]: Shopping
+                - generic [ref=f11e219]:
+                  - paragraph [ref=f11e220]: "-84.76"
+                  - paragraph [ref=f11e221]: 2023-05-06
+              - generic [ref=f11e222]:
+                - generic [ref=f11e223]:
+                  - paragraph [ref=f11e224]: Salary
+                  - paragraph [ref=f11e225]: Income
+                - generic [ref=f11e226]:
+                  - paragraph [ref=f11e227]: "+3200.00"
+                  - paragraph [ref=f11e228]: 2023-05-05
+              - generic [ref=f11e229]:
+                - generic [ref=f11e230]:
+                  - paragraph [ref=f11e231]: Grocery Store
+                  - paragraph [ref=f11e232]: Food
+                - generic [ref=f11e233]:
+                  - paragraph [ref=f11e234]: "-65.35"
+                  - paragraph [ref=f11e235]: 2023-05-04
+              - generic [ref=f11e236]:
+                - generic [ref=f11e237]:
+                  - paragraph [ref=f11e238]: Gas Station
+                  - paragraph [ref=f11e239]: Transport
+                - generic [ref=f11e240]:
+                  - paragraph [ref=f11e241]: "-45.20"
+                  - paragraph [ref=f11e242]: 2023-05-03
+              - generic [ref=f11e243]:
+                - generic [ref=f11e244]:
+                  - paragraph [ref=f11e245]: Netflix
+                  - paragraph [ref=f11e246]: Entertainment
+                - generic [ref=f11e247]:
+                  - paragraph [ref=f11e248]: "-14.99"
+                  - paragraph [ref=f11e249]: 2023-05-02
+  - generic [ref=f11e250]: "0"

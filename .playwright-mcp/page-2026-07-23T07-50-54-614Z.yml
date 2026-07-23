@@ -1,0 +1,235 @@
+- generic [ref=f3e3]:
+  - banner [ref=f3e4]:
+    - navigation [ref=f3e5]:
+      - link [ref=f3e6] [cursor=pointer]:
+        - /url: "#hero"
+        - img "Массажный кабинет"
+        - paragraph [ref=f3e8]: Marina Yurkova massage
+      - generic [ref=f3e9]:
+        - link "Главная" [ref=f3e10] [cursor=pointer]:
+          - /url: "#hero"
+        - link "Услуги" [ref=f3e11] [cursor=pointer]:
+          - /url: "#services"
+        - link "Акции" [ref=f3e12] [cursor=pointer]:
+          - /url: "#promotions"
+        - link "Обучение" [ref=f3e13] [cursor=pointer]:
+          - /url: "#training"
+        - link "Галерея" [ref=f3e14] [cursor=pointer]:
+          - /url: "#portfolio"
+        - link "Сертификаты" [ref=f3e15] [cursor=pointer]:
+          - /url: "#certificates"
+        - link "Контакты" [ref=f3e16] [cursor=pointer]:
+          - /url: "#contacts"
+        - link "Записаться" [ref=f3e17] [cursor=pointer]:
+          - /url: "#contacts"
+  - main [ref=f3e18]:
+    - generic [ref=f3e19]:
+      - generic [ref=f3e23]:
+        - generic [ref=f3e24]:
+          - generic [ref=f3e25]: Массажный кабинет
+          - heading "Юркова Марина Анатольевна" [level=1] [ref=f3e28]: ЮрковаМарина Анатольевна
+          - paragraph [ref=f3e29]: Профессиональный массаж для вашего здоровья и гармонии. Индивидуальный подход, проверенные техники, атмосфера уюта.
+          - generic [ref=f3e30]:
+            - link "Наши услуги" [ref=f3e31] [cursor=pointer]:
+              - /url: "#services"
+            - link "Записаться" [ref=f3e32] [cursor=pointer]:
+              - /url: "#contacts"
+          - generic [ref=f3e33]:
+            - generic [ref=f3e34]: г. Киселёвск
+            - generic [ref=f3e36]: по записи
+            - link "+7 (905) 071-52-62" [ref=f3e38] [cursor=pointer]:
+              - /url: tel:+79050715262
+        - link [ref=f3e41] [cursor=pointer]:
+          - /url: "#services"
+          - img "Массажный кабинет Марины Юрковой" [ref=f3e48]
+      - link [ref=f3e50] [cursor=pointer]:
+        - /url: "#services"
+    - generic [ref=f3e55]:
+      - text: Что мы предлагаем
+      - heading "Наши услуги" [level=2] [ref=f3e56]
+      - paragraph [ref=f3e57]: Профессиональный массаж для оздоровления и расслабления
+    - generic [ref=f3e60]:
+      - generic [ref=f3e61]:
+        - text: Специальные предложения
+        - heading "Акции" [level=2] [ref=f3e62]
+        - paragraph [ref=f3e63]: Выгодные предложения для вашего здоровья и красоты
+      - generic [ref=f3e65] [cursor=pointer]:
+        - img "Абонемент на 10 сеансов" [ref=f3e66]
+        - generic [ref=f3e68]: 💎
+        - generic [ref=f3e72]:
+          - generic [ref=f3e73]: Акция
+          - heading "Абонемент на 10 сеансов" [level=3] [ref=f3e79]
+          - paragraph [ref=f3e80]: Приобретите абонемент на 10 сеансов массажа и получите постановку банок в подарок
+          - generic [ref=f3e81]: Подробнее
+    - generic [ref=f3e86]:
+      - generic [ref=f3e87]:
+        - text: Обучение массажу
+        - heading "Станьте профессионалом" [level=2] [ref=f3e88]
+      - link "Записаться на обучение" [ref=f3e90] [cursor=pointer]:
+        - /url: "#contacts"
+    - generic [ref=f3e93]:
+      - generic [ref=f3e94]:
+        - heading "Портфолио" [level=2] [ref=f3e95]
+        - paragraph [ref=f3e96]: Мои дипломы и сертификаты
+      - generic [ref=f3e97]:
+        - button "Фото салона 1 1" [ref=f3e98] [cursor=pointer]:
+          - generic [ref=f3e99]:
+            - img "Фото салона 1" [ref=f3e100]
+            - generic [ref=f3e103]: "1"
+        - button "Фото салона 2 2" [ref=f3e112] [cursor=pointer]:
+          - generic [ref=f3e113]:
+            - img "Фото салона 2" [ref=f3e114]
+            - generic [ref=f3e117]: "2"
+        - button "Фото салона 3 3" [ref=f3e126] [cursor=pointer]:
+          - generic [ref=f3e127]:
+            - img "Фото салона 3" [ref=f3e128]
+            - generic [ref=f3e131]: "3"
+        - button "Фото салона 4 4" [ref=f3e140] [cursor=pointer]:
+          - generic [ref=f3e141]:
+            - img "Фото салона 4" [ref=f3e142]
+            - generic [ref=f3e145]: "4"
+        - button "Фото салона 5 5" [ref=f3e154] [cursor=pointer]:
+          - generic [ref=f3e155]:
+            - img "Фото салона 5" [ref=f3e156]
+            - generic [ref=f3e159]: "5"
+        - button "Фото салона 6 6" [ref=f3e168] [cursor=pointer]:
+          - generic [ref=f3e169]:
+            - img "Фото салона 6" [ref=f3e170]
+            - generic [ref=f3e173]: "6"
+        - button "Фото салона 7 7" [ref=f3e182] [cursor=pointer]:
+          - generic [ref=f3e183]:
+            - img "Фото салона 7" [ref=f3e184]
+            - generic [ref=f3e187]: "7"
+        - button "Фото салона 8 8" [ref=f3e196] [cursor=pointer]:
+          - generic [ref=f3e197]:
+            - img "Фото салона 8" [ref=f3e198]
+            - generic [ref=f3e201]: "8"
+        - button "Фото салона 9 9" [ref=f3e210] [cursor=pointer]:
+          - generic [ref=f3e211]:
+            - img "Фото салона 9" [ref=f3e212]
+            - generic [ref=f3e215]: "9"
+        - button "Фото салона 10 10" [ref=f3e224] [cursor=pointer]:
+          - generic [ref=f3e225]:
+            - img "Фото салона 10" [ref=f3e226]
+            - generic [ref=f3e229]: "10"
+        - button "Фото салона 11 11" [ref=f3e238] [cursor=pointer]:
+          - generic [ref=f3e239]:
+            - img "Фото салона 11" [ref=f3e240]
+            - generic [ref=f3e243]: "11"
+        - button "Фото салона 12 12" [ref=f3e252] [cursor=pointer]:
+          - generic [ref=f3e253]:
+            - img "Фото салона 12" [ref=f3e254]
+            - generic [ref=f3e257]: "12"
+        - button "Фото салона 13 13" [ref=f3e266] [cursor=pointer]:
+          - generic [ref=f3e267]:
+            - img "Фото салона 13" [ref=f3e268]
+            - generic [ref=f3e271]: "13"
+        - button "Фото салона 14 14" [ref=f3e280] [cursor=pointer]:
+          - generic [ref=f3e281]:
+            - img "Фото салона 14" [ref=f3e282]
+            - generic [ref=f3e285]: "14"
+        - button "Фото салона 15 15" [ref=f3e294] [cursor=pointer]:
+          - generic [ref=f3e295]:
+            - img "Фото салона 15" [ref=f3e296]
+            - generic [ref=f3e299]: "15"
+        - button "Фото салона 16 16" [ref=f3e308] [cursor=pointer]:
+          - generic [ref=f3e309]:
+            - img "Фото салона 16" [ref=f3e310]
+            - generic [ref=f3e313]: "16"
+        - button "Фото салона 17 17" [ref=f3e322] [cursor=pointer]:
+          - generic [ref=f3e323]:
+            - img "Фото салона 17" [ref=f3e324]
+            - generic [ref=f3e327]: "17"
+        - button "Фото салона 18 18" [ref=f3e336] [cursor=pointer]:
+          - generic [ref=f3e337]:
+            - img "Фото салона 18" [ref=f3e338]
+            - generic [ref=f3e341]: "18"
+      - link "Записаться на массаж" [ref=f3e351] [cursor=pointer]:
+        - /url: "#contacts"
+    - generic [ref=f3e354]:
+      - generic [ref=f3e355]:
+        - text: Идеальный подарок
+        - heading "Подарочные сертификаты" [level=2] [ref=f3e356]
+        - paragraph [ref=f3e357]: Подарите моменты гармонии и уюта своим близким
+      - generic [ref=f3e358]:
+        - generic [ref=f3e360] [cursor=pointer]:
+          - img "Подарочный сертификат" [ref=f3e361]
+          - generic [ref=f3e363]:
+            - generic [ref=f3e364]: Подарочный
+            - heading "Подарочный сертификат" [level=3] [ref=f3e371]
+            - paragraph [ref=f3e372]: Подарите близким незабываемые моменты расслабления и заботы о здоровье
+        - generic [ref=f3e374] [cursor=pointer]:
+          - img "Подарочный сертификат" [ref=f3e375]
+          - generic [ref=f3e377]:
+            - generic [ref=f3e378]: Подарочный
+            - heading "Подарочный сертификат" [level=3] [ref=f3e385]
+            - paragraph [ref=f3e386]: Идеальный подарок для тех, кто ценит гармонию и уют
+        - generic [ref=f3e388] [cursor=pointer]:
+          - img "Подарочный сертификат" [ref=f3e389]
+          - generic [ref=f3e391]:
+            - generic [ref=f3e392]: Подарочный
+            - heading "Подарочный сертификат" [level=3] [ref=f3e399]
+            - paragraph [ref=f3e400]: Возможность выбрать любую услугу из нашего прайс-листа
+    - generic [ref=f3e405]:
+      - generic [ref=f3e406]:
+        - text: Свяжитесь с нами
+        - heading "Контакты" [level=2] [ref=f3e407]
+      - generic [ref=f3e408]:
+        - generic [ref=f3e409]:
+          - heading "Юркова Марина Анатольевна" [level=3] [ref=f3e410]
+          - generic [ref=f3e411]:
+            - link [ref=f3e412] [cursor=pointer]:
+              - /url: tel:+79050715262
+              - generic [ref=f3e416]:
+                - paragraph [ref=f3e417]: Телефон
+                - paragraph [ref=f3e418]: +7 (905) 071-52-62
+            - generic [ref=f3e424]:
+              - paragraph [ref=f3e425]: Адрес
+              - paragraph [ref=f3e426]: г. Киселёвск, ул. 50 лет города, д.7, офис 9
+              - paragraph [ref=f3e427]: 3 этаж
+            - generic [ref=f3e433]:
+              - paragraph [ref=f3e434]: Режим работы
+              - paragraph [ref=f3e435]: По записи
+              - paragraph [ref=f3e436]: Звоните — договоримся об удобном времени
+          - paragraph [ref=f3e439]: Я — дипломированный специалист с многолетним опытом в массаже. Использую только профессиональные техники и индивидуальный подход к каждому клиенту. Приходите — я помогу вам расслабиться, восстановить силы и улучшить самочувствие.
+          - link "Позвонить сейчас" [ref=f3e441] [cursor=pointer]:
+            - /url: tel:+79050715262
+        - iframe [ref=f3e445]
+  - contentinfo [ref=f3e446]:
+    - generic [ref=f3e447]:
+      - generic [ref=f3e448]:
+        - generic [ref=f3e449]:
+          - paragraph [ref=f3e453]: Marina Yurkova massage
+          - paragraph [ref=f3e454]: Профессиональный массаж и обучение в Киселёвске. Индивидуальный подход, проверенные техники, комфортная атмосфера.
+        - generic [ref=f3e455]:
+          - heading "Навигация" [level=4] [ref=f3e456]
+          - list [ref=f3e457]:
+            - listitem [ref=f3e458]:
+              - link "Услуги" [ref=f3e459] [cursor=pointer]:
+                - /url: "#services"
+            - listitem [ref=f3e460]:
+              - link "Акции" [ref=f3e461] [cursor=pointer]:
+                - /url: "#promotions"
+            - listitem [ref=f3e462]:
+              - link "Обучение" [ref=f3e463] [cursor=pointer]:
+                - /url: "#training"
+            - listitem [ref=f3e464]:
+              - link "Галерея" [ref=f3e465] [cursor=pointer]:
+                - /url: "#portfolio"
+            - listitem [ref=f3e466]:
+              - link "Сертификаты" [ref=f3e467] [cursor=pointer]:
+                - /url: "#certificates"
+            - listitem [ref=f3e468]:
+              - link "Контакты" [ref=f3e469] [cursor=pointer]:
+                - /url: "#contacts"
+        - generic [ref=f3e470]:
+          - heading "Контакты" [level=4] [ref=f3e471]
+          - list [ref=f3e472]:
+            - listitem [ref=f3e473]:
+              - link "+7 (905) 071-52-62" [ref=f3e474] [cursor=pointer]:
+                - /url: tel:+79050715262
+            - listitem [ref=f3e477]:
+              - generic [ref=f3e481]: г. Киселёвск, ул. 50 лет города, д.7, офис 9
+      - generic [ref=f3e482]:
+        - paragraph [ref=f3e483]: © 2026 Массажный кабинет — Марина Юркова
+        - paragraph [ref=f3e484]: г. Киселёвск

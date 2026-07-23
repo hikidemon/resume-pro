@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#18011F"/>
+      <stop offset="50%" stop-color="#7621B0"/>
+      <stop offset="100%" stop-color="#BE4C00"/>
+    </linearGradient>
+  </defs>
+  <circle cx="200" cy="200" r="190" fill="url(#bg)"/>
+  <circle cx="200" cy="200" r="185" fill="none" stroke="rgba(255,255,255,0.2)" stroke-width="2"/>
+  <text x="200" y="220" font-family="Kanit, sans-serif" font-size="140" font-weight="700" fill="white" text-anchor="middle" dominant-baseline="middle">NY</text>
+</svg>

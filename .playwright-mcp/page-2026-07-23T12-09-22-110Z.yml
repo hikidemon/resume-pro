@@ -1,0 +1,44 @@
+- generic [active] [ref=f6e1]:
+  - generic [ref=f6e3]:
+    - generic [ref=f6e7]:
+      - generic [ref=f6e9]:
+        - heading "Регистрация" [level=1] [ref=f6e10]
+        - generic [ref=f6e11]:
+          - generic [ref=f6e12]: "*Почта"
+          - textbox "*Почта" [ref=f6e16]:
+            - /placeholder: Email
+        - generic [ref=f6e17]:
+          - generic [ref=f6e18]: "*Пароль"
+          - textbox "*Пароль" [ref=f6e22]:
+            - /placeholder: Password
+        - generic [ref=f6e23]: Я согласен на обработку персональных данных и принимаю условия политики конфиденциальности.
+        - button "Зарегистрироваться" [disabled] [ref=f6e28]
+      - generic [ref=f6e31]:
+        - heading "Авторизация" [level=1] [ref=f6e32]
+        - generic [ref=f6e33]:
+          - generic [ref=f6e34]: "*Почта"
+          - textbox "*Почта" [ref=f6e38]:
+            - /placeholder: Email
+        - generic [ref=f6e39]:
+          - generic [ref=f6e40]: "*Пароль"
+          - textbox "*Пароль" [ref=f6e44]:
+            - /placeholder: Password
+        - generic [ref=f6e45] [cursor=pointer]: Забыли пароль?
+        - button "Войти" [disabled] [ref=f6e46]
+      - generic [ref=f6e49]:
+        - generic [ref=f6e50]:
+          - heading "Авторизация" [level=1] [ref=f6e51]
+          - button "Авторизоваться" [ref=f6e52] [cursor=pointer]
+        - generic [ref=f6e54]:
+          - heading "Регистрация" [level=1] [ref=f6e55]
+          - button "Зарегистрироваться" [ref=f6e56] [cursor=pointer]
+    - generic [ref=f6e58]:
+      - paragraph [ref=f6e59]:
+        - text: Мы используем файлы cookie для улучшения вашего опыта. Нажимая «Принять», вы соглашаетесь с нашей
+        - link "Политикой конфиденциальности" [ref=f6e60] [cursor=pointer]:
+          - /url: /privacy-policy
+        - text: .
+      - button "Принять" [ref=f6e61] [cursor=pointer]
+  - generic [ref=f6e62]:
+    - generic "Toggle devtools panel" [ref=f6e63] [cursor=pointer]
+    - generic "Toggle Component Inspector" [ref=f6e69] [cursor=pointer]

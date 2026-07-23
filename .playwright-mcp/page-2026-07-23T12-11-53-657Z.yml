@@ -1,0 +1,41 @@
+- generic [active] [ref=f13e1]:
+  - generic [ref=f13e3]:
+    - generic [ref=f13e6]:
+      - banner [ref=f13e7]:
+        - generic [ref=f13e8]:
+          - button "Войти" [ref=f13e9] [cursor=pointer]
+          - button "Регистрация" [ref=f13e11] [cursor=pointer]
+        - superscript [ref=f13e20] [cursor=pointer]: "1"
+        - generic [ref=f13e21]:
+          - checkbox
+        - img "Профиль" [ref=f13e29] [cursor=pointer]
+      - generic [ref=f13e32]:
+        - complementary [ref=f13e33]:
+          - generic [ref=f13e34] [cursor=pointer]:
+            - img "toggle" [ref=f13e35]
+            - generic [ref=f13e36]: Изумрудный город
+          - generic [ref=f13e37] [cursor=pointer]: Новости
+          - generic [ref=f13e42] [cursor=pointer]: Расписание
+          - generic [ref=f13e47] [cursor=pointer]: Мероприятия
+          - generic [ref=f13e52] [cursor=pointer]: Наставники
+          - generic [ref=f13e57] [cursor=pointer]: Ученики
+          - generic [ref=f13e64] [cursor=pointer]: Программы
+          - generic [ref=f13e70] [cursor=pointer]: Мы в VK
+          - generic [ref=f13e75] [cursor=pointer]: Telegram Бот
+          - generic [ref=f13e80] [cursor=pointer]: Группы
+          - generic [ref=f13e87] [cursor=pointer]: Мои дети
+        - button "Добавить пост" [ref=f13e95] [cursor=pointer]
+    - generic [ref=f13e97]:
+      - paragraph [ref=f13e98]:
+        - text: Мы используем файлы cookie для улучшения вашего опыта. Нажимая «Принять», вы соглашаетесь с нашей
+        - link "Политикой конфиденциальности" [ref=f13e99] [cursor=pointer]:
+          - /url: /privacy-policy
+        - text: .
+      - button "Принять" [ref=f13e100] [cursor=pointer]
+  - generic [ref=f13e101]:
+    - generic "Toggle devtools panel" [ref=f13e102] [cursor=pointer]
+    - generic "Toggle Component Inspector" [ref=f13e108] [cursor=pointer]
+  - alert [ref=f13e113]:
+    - generic [ref=f13e117]:
+      - heading "Ошибка" [level=2] [ref=f13e118]
+      - paragraph [ref=f13e120]: Failed to fetch events

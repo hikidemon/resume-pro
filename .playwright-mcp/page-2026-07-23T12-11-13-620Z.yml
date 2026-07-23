@@ -1,0 +1,211 @@
+- generic [active] [ref=f9e1]:
+  - generic [ref=f9e3]:
+    - generic [ref=f9e6]:
+      - banner [ref=f9e7]:
+        - generic [ref=f9e8]:
+          - button "Войти" [ref=f9e9] [cursor=pointer]
+          - button "Регистрация" [ref=f9e11] [cursor=pointer]
+        - superscript [ref=f9e20] [cursor=pointer]: "3"
+        - generic [ref=f9e21]:
+          - checkbox
+        - img "Профиль" [ref=f9e29] [cursor=pointer]
+      - generic [ref=f9e32]:
+        - complementary [ref=f9e33]:
+          - generic [ref=f9e34] [cursor=pointer]:
+            - img "toggle" [ref=f9e35]
+            - generic [ref=f9e36]: Изумрудный город
+          - generic [ref=f9e37] [cursor=pointer]: Новости
+          - generic [ref=f9e42] [cursor=pointer]: Расписание
+          - generic [ref=f9e47] [cursor=pointer]: Мероприятия
+          - generic [ref=f9e52] [cursor=pointer]: Наставники
+          - generic [ref=f9e57] [cursor=pointer]: Ученики
+          - generic [ref=f9e64] [cursor=pointer]: Программы
+          - generic [ref=f9e70] [cursor=pointer]: Мы в VK
+          - generic [ref=f9e75] [cursor=pointer]: Telegram Бот
+          - generic [ref=f9e80] [cursor=pointer]: Группы
+          - generic [ref=f9e87] [cursor=pointer]: Мои дети
+        - generic [ref=f9e94]:
+          - generic [ref=f9e95]:
+            - textbox "Поиск учеников" [ref=f9e96]
+            - generic [ref=f9e97]:
+              - button [disabled] [ref=f9e98]
+              - button [disabled] [ref=f9e103]
+              - button [ref=f9e108] [cursor=pointer]
+              - button [ref=f9e113] [cursor=pointer]
+              - button [ref=f9e118] [cursor=pointer]
+          - generic [ref=f9e125]:
+            - table [ref=f9e127]:
+              - rowgroup [ref=f9e134]:
+                - row [ref=f9e135]:
+                  - columnheader "№" [ref=f9e136]
+                  - columnheader "Аватар" [ref=f9e138]
+                  - columnheader [ref=f9e140] [cursor=pointer]
+                  - columnheader "VK" [ref=f9e145]
+                  - columnheader "Действия" [ref=f9e147]
+            - table [ref=f9e153]:
+              - rowgroup [ref=f9e160]:
+                - row [ref=f9e161]:
+                  - cell "1" [ref=f9e162]
+                  - cell [ref=f9e165]
+                  - cell "Иван Иванов" [ref=f9e169]
+                  - cell [ref=f9e171]:
+                    - link "Профиль" [ref=f9e173] [cursor=pointer]:
+                      - /url: https://vk.com/ivanov
+                  - cell [ref=f9e176]:
+                    - generic [ref=f9e177]:
+                      - button [ref=f9e178] [cursor=pointer]
+                      - button [ref=f9e184] [cursor=pointer]
+                - row [ref=f9e189]:
+                  - cell "2" [ref=f9e190]
+                  - cell [ref=f9e193]
+                  - cell "Мария Петрова" [ref=f9e197]
+                  - cell [ref=f9e199]:
+                    - link "Профиль" [ref=f9e201] [cursor=pointer]:
+                      - /url: https://vk.com/petrova
+                  - cell [ref=f9e204]:
+                    - generic [ref=f9e205]:
+                      - button [ref=f9e206] [cursor=pointer]
+                      - button [ref=f9e212] [cursor=pointer]
+                - row [ref=f9e217]:
+                  - cell "3" [ref=f9e218]
+                  - cell [ref=f9e221]
+                  - cell "Мария Петрова" [ref=f9e225]
+                  - cell [ref=f9e227]:
+                    - link "Профиль" [ref=f9e229] [cursor=pointer]:
+                      - /url: https://vk.com/petrova
+                  - cell [ref=f9e232]:
+                    - generic [ref=f9e233]:
+                      - button [ref=f9e234] [cursor=pointer]
+                      - button [ref=f9e240] [cursor=pointer]
+                - row [ref=f9e245]:
+                  - cell "4" [ref=f9e246]
+                  - cell [ref=f9e249]
+                  - cell "Мария Петрова" [ref=f9e253]
+                  - cell [ref=f9e255]:
+                    - link "Профиль" [ref=f9e257] [cursor=pointer]:
+                      - /url: https://vk.com/petrova
+                  - cell [ref=f9e260]:
+                    - generic [ref=f9e261]:
+                      - button [ref=f9e262] [cursor=pointer]
+                      - button [ref=f9e268] [cursor=pointer]
+                - row [ref=f9e273]:
+                  - cell "5" [ref=f9e274]
+                  - cell [ref=f9e277]
+                  - cell "Мария Петрова" [ref=f9e281]
+                  - cell [ref=f9e283]:
+                    - link "Профиль" [ref=f9e285] [cursor=pointer]:
+                      - /url: https://vk.com/petrova
+                  - cell [ref=f9e288]:
+                    - generic [ref=f9e289]:
+                      - button [ref=f9e290] [cursor=pointer]
+                      - button [ref=f9e296] [cursor=pointer]
+                - row [ref=f9e301]:
+                  - cell "6" [ref=f9e302]
+                  - cell [ref=f9e305]
+                  - cell "Мария Петрова" [ref=f9e309]
+                  - cell [ref=f9e311]:
+                    - link "Профиль" [ref=f9e313] [cursor=pointer]:
+                      - /url: https://vk.com/petrova
+                  - cell [ref=f9e316]:
+                    - generic [ref=f9e317]:
+                      - button [ref=f9e318] [cursor=pointer]
+                      - button [ref=f9e324] [cursor=pointer]
+                - row [ref=f9e329]:
+                  - cell "7" [ref=f9e330]
+                  - cell [ref=f9e333]
+                  - cell "Мария Петрова" [ref=f9e337]
+                  - cell [ref=f9e339]:
+                    - link "Профиль" [ref=f9e341] [cursor=pointer]:
+                      - /url: https://vk.com/petrova
+                  - cell [ref=f9e344]:
+                    - generic [ref=f9e345]:
+                      - button [ref=f9e346] [cursor=pointer]
+                      - button [ref=f9e352] [cursor=pointer]
+                - row [ref=f9e357]:
+                  - cell "8" [ref=f9e358]
+                  - cell [ref=f9e361]
+                  - cell "Мария Петрова" [ref=f9e365]
+                  - cell [ref=f9e367]:
+                    - link "Профиль" [ref=f9e369] [cursor=pointer]:
+                      - /url: https://vk.com/petrova
+                  - cell [ref=f9e372]:
+                    - generic [ref=f9e373]:
+                      - button [ref=f9e374] [cursor=pointer]
+                      - button [ref=f9e380] [cursor=pointer]
+                - row [ref=f9e385]:
+                  - cell "9" [ref=f9e386]
+                  - cell [ref=f9e389]
+                  - cell "Мария Петрова" [ref=f9e393]
+                  - cell [ref=f9e395]:
+                    - link "Профиль" [ref=f9e397] [cursor=pointer]:
+                      - /url: https://vk.com/petrova
+                  - cell [ref=f9e400]:
+                    - generic [ref=f9e401]:
+                      - button [ref=f9e402] [cursor=pointer]
+                      - button [ref=f9e408] [cursor=pointer]
+                - row [ref=f9e413]:
+                  - cell "10" [ref=f9e414]
+                  - cell [ref=f9e417]
+                  - cell "Мария Петрова" [ref=f9e421]
+                  - cell [ref=f9e423]:
+                    - link "Профиль" [ref=f9e425] [cursor=pointer]:
+                      - /url: https://vk.com/petrova
+                  - cell [ref=f9e428]:
+                    - generic [ref=f9e429]:
+                      - button [ref=f9e430] [cursor=pointer]
+                      - button [ref=f9e436] [cursor=pointer]
+                - row [ref=f9e441]:
+                  - cell "11" [ref=f9e442]
+                  - cell [ref=f9e445]
+                  - cell "Мария Петрова" [ref=f9e449]
+                  - cell [ref=f9e451]:
+                    - link "Профиль" [ref=f9e453] [cursor=pointer]:
+                      - /url: https://vk.com/petrova
+                  - cell [ref=f9e456]:
+                    - generic [ref=f9e457]:
+                      - button [ref=f9e458] [cursor=pointer]
+                      - button [ref=f9e464] [cursor=pointer]
+                - row [ref=f9e469]:
+                  - cell "12" [ref=f9e470]
+                  - cell [ref=f9e473]
+                  - cell "Мария Петрова" [ref=f9e477]
+                  - cell [ref=f9e479]:
+                    - link "Профиль" [ref=f9e481] [cursor=pointer]:
+                      - /url: https://vk.com/petrova
+                  - cell [ref=f9e484]:
+                    - generic [ref=f9e485]:
+                      - button [ref=f9e486] [cursor=pointer]
+                      - button [ref=f9e492] [cursor=pointer]
+                - row [ref=f9e497]:
+                  - cell "13" [ref=f9e498]
+                  - cell [ref=f9e501]
+                  - cell "Мария Петрова" [ref=f9e505]
+                  - cell [ref=f9e507]:
+                    - link "Профиль" [ref=f9e509] [cursor=pointer]:
+                      - /url: https://vk.com/petrova
+                  - cell [ref=f9e512]:
+                    - generic [ref=f9e513]:
+                      - button [ref=f9e514] [cursor=pointer]
+                      - button [ref=f9e520] [cursor=pointer]
+                - row [ref=f9e525]:
+                  - cell "14" [ref=f9e526]
+                  - cell [ref=f9e529]
+                  - cell "Мария Петрова" [ref=f9e533]
+                  - cell [ref=f9e535]:
+                    - link "Профиль" [ref=f9e537] [cursor=pointer]:
+                      - /url: https://vk.com/petrova
+                  - cell [ref=f9e540]:
+                    - generic [ref=f9e541]:
+                      - button [ref=f9e542] [cursor=pointer]
+                      - button [ref=f9e548] [cursor=pointer]
+          - button "Добавить ученика" [ref=f9e553] [cursor=pointer]
+    - generic [ref=f9e555]:
+      - paragraph [ref=f9e556]:
+        - text: Мы используем файлы cookie для улучшения вашего опыта. Нажимая «Принять», вы соглашаетесь с нашей
+        - link "Политикой конфиденциальности" [ref=f9e557] [cursor=pointer]:
+          - /url: /privacy-policy
+        - text: .
+      - button "Принять" [ref=f9e558] [cursor=pointer]
+  - generic [ref=f9e559]:
+    - generic "Toggle devtools panel" [ref=f9e560] [cursor=pointer]
+    - generic "Toggle Component Inspector" [ref=f9e566] [cursor=pointer]

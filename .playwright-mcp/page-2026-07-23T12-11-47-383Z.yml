@@ -1,0 +1,39 @@
+- generic [active] [ref=f12e1]:
+  - generic [ref=f12e3]:
+    - generic [ref=f12e6]:
+      - banner [ref=f12e7]:
+        - generic [ref=f12e8]:
+          - button "Войти" [ref=f12e9] [cursor=pointer]
+          - button "Регистрация" [ref=f12e11] [cursor=pointer]
+        - superscript [ref=f12e20] [cursor=pointer]: "3"
+        - generic [ref=f12e21]:
+          - checkbox
+        - img "Профиль" [ref=f12e29] [cursor=pointer]
+      - complementary [ref=f12e33]:
+        - generic [ref=f12e34] [cursor=pointer]:
+          - img "toggle" [ref=f12e35]
+          - generic [ref=f12e36]: Изумрудный город
+        - generic [ref=f12e37] [cursor=pointer]: Новости
+        - generic [ref=f12e42] [cursor=pointer]: Расписание
+        - generic [ref=f12e47] [cursor=pointer]: Мероприятия
+        - generic [ref=f12e52] [cursor=pointer]: Наставники
+        - generic [ref=f12e57] [cursor=pointer]: Ученики
+        - generic [ref=f12e64] [cursor=pointer]: Программы
+        - generic [ref=f12e70] [cursor=pointer]: Мы в VK
+        - generic [ref=f12e75] [cursor=pointer]: Telegram Бот
+        - generic [ref=f12e80] [cursor=pointer]: Группы
+        - generic [ref=f12e87] [cursor=pointer]: Мои дети
+    - generic [ref=f12e94]:
+      - paragraph [ref=f12e95]:
+        - text: Мы используем файлы cookie для улучшения вашего опыта. Нажимая «Принять», вы соглашаетесь с нашей
+        - link "Политикой конфиденциальности" [ref=f12e96] [cursor=pointer]:
+          - /url: /privacy-policy
+        - text: .
+      - button "Принять" [ref=f12e97] [cursor=pointer]
+  - generic [ref=f12e98]:
+    - generic "Toggle devtools panel" [ref=f12e99] [cursor=pointer]
+    - generic "Toggle Component Inspector" [ref=f12e105] [cursor=pointer]
+  - alert [ref=f12e110]:
+    - generic [ref=f12e114]:
+      - heading "Ошибка" [level=2] [ref=f12e115]
+      - paragraph [ref=f12e117]: Failed to fetch VK posts
